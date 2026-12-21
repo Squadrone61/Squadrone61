@@ -8,7 +8,7 @@
 
 ### What I Do
 
-- **Enterprise Frontend Leadership:** Frontend Discipline Lead at **Etiya**, architecting an Angular (v21+) Nx monorepo with Atomic Design UI kits, NGXS state management, and plugin extensibility serving **7 enterprise clients** (4 telecom operators + 3 cross-industry organizations) while mentoring **2–4 engineers**.
+- **Enterprise Frontend Leadership:** Frontend Discipline Lead at **Etiya**, architecting an Angular (v21+) Nx monorepo with Atomic Design UI kits, NGXS state management, and plugin extensibility serving **multiple enterprise telecom and B2B clients** while mentoring **2–4 engineers**.
 - **Agentic AI & Full-Stack Systems:** Independently architect and ship TypeScript AI applications using the **Model Context Protocol (MCP)**, **Claude Agent SDK**, **Next.js**, **PostgreSQL**, **Docker**, and **Cloudflare Workers**.
 - **AI-Assisted Engineering:** Authoring structured `AGENTS.md` specifications, role-based docs, and coding-agent workflows (Claude Code, Windsurf) for repeatable team velocity.
 
