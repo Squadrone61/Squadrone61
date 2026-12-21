@@ -33,7 +33,7 @@
 
 - **AI & Agents:** Model Context Protocol (MCP), Claude Agent SDK, Structured JSON LLM Pipelines, `AGENTS.md` Workflows
 - **Frontend:** TypeScript, JavaScript (ES2024), React 19, Next.js, Angular (v21+, Nx, NGXS), SvelteKit, Astro, Tailwind CSS, Three.js / React Three Fiber, WebSockets, PWA
-- **Backend & Edge:** Node.js, PostgreSQL, Prisma, Cloudflare Workers & D1, REST APIs, Zod, Typesense
+- **Backend & Edge:** Node.js, PostgreSQL, Prisma, Cloudflare Workers & D1, REST APIs, Zod
 - **Infra & Testing:** Docker & Docker Compose, Turborepo, Nx, pnpm Workspaces, Playwright, Vitest, Testcontainers, CI/CD, Linux / systemd, Nginx, Tailscale
 
 ---
