@@ -25,7 +25,7 @@
 | **[navui](https://github.com/Squadrone61/navui)** | Retro CRT desktop portfolio website using files and folders instead of pages | React 19, TypeScript, Vite 7, Tailwind CSS v4, Zustand, Motion | [Live at safaakyuz.com](https://safaakyuz.com) |
 | **[yt-player](https://github.com/Squadrone61/yt-player)** | Cross-platform YouTube Music desktop player with system tray, persistent session, and OS media controls | Electron, JavaScript, electron-builder, electron-store, electron-updater | Windows & macOS builds · Media keys & taskbar controls |
 
-> Also built privately: **Akyüz Perde Home** (Cloudflare Pages Functions + D1 SQLite multi-user cloud accounting/POS with PBKDF2/HMAC-SHA256 JWT auth & Vitest) and **safapi** (Tailscale-isolated Raspberry Pi 5 homelab gateway & offline-first PWA control plane managing 8 systemd services and 11 self-hosted apps).
+> Also run a **hobby home lab** (Tailscale-isolated Raspberry Pi 5 gateway & offline-first PWA control plane managing 8 systemd services and 11 self-hosted apps behind Nginx and WireGuard).
 
 ---
 
@@ -33,7 +33,7 @@
 
 - **AI & Agents:** Model Context Protocol (MCP), Claude Agent SDK, Structured JSON LLM Pipelines, `AGENTS.md` Workflows
 - **Frontend:** TypeScript, JavaScript (ES2024), React 19, Next.js, Angular (v21+, Nx, NGXS), SvelteKit, Astro, Tailwind CSS, Three.js / React Three Fiber, WebSockets, PWA
-- **Backend & Edge:** Node.js, PostgreSQL, Prisma, Cloudflare Workers & D1, REST APIs, Zod
+- **Backend & Edge:** Node.js, PostgreSQL, Prisma, Cloudflare Workers, REST APIs, Zod
 - **Infra & Testing:** Docker & Docker Compose, Turborepo, Nx, pnpm Workspaces, Playwright, Vitest, Testcontainers, CI/CD, Linux / systemd, Nginx, Tailscale
 
 ---
